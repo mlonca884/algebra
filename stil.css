@@ -86,7 +86,10 @@ button[type="button"]:focus {
 }
 
 
-
+.gumbi-forme {
+    display: flex;
+    gap: 12px;
+}
 
 .prijava {
     display: flex;
