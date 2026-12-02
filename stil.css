@@ -7,21 +7,44 @@ body {
     /* Ostavlja unutarnji razmak lijevo i desno */
 
     background-image: url("slike/pozadina-parkovi.png");
-    
-    /* Centrira pozadinsku sliku */
+
+
     background-attachment: fixed;
-    /* Slika ostaje na istom mjestu u prozoru dok pomičeš stranicu */
     background-size: cover;
 
+    animation: prikazStranice 0.5s;
+}
+
+@keyframes prikazStranice {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
 }
 
 h1 {
-    color: darkgreen;
+    color: white;
     text-align: center;
+    animation: pozadinaNaslova 3s infinite alternate;
 }
+
+@keyframes pozadinaNaslova {
+    from {
+        background-color: lightblue;
+    }
+
+    to {
+        background-color: lightgreen;
+    }
+}
+
 
 a {
     color: darkgreen;
+    transition: color 0.3s, background-color 0.3s;
 }
 
 a:hover {
@@ -41,3 +64,33 @@ form {
     padding: 16px;
     margin: 16px 0;
 }
+
+
+input[type="submit"],
+input[type="reset"],
+button[type="button"] {
+    background-color: white;
+    color: darkgreen;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+input[type="submit"]:hover,
+input[type="submit"]:focus,
+input[type="reset"]:hover,
+input[type="reset"]:focus,
+button[type="button"]:hover,
+button[type="button"]:focus {
+    background-color: darkgreen;
+    color: white;
+}
+
+
+
+
+.prijava {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
